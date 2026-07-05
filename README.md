@@ -6,7 +6,7 @@ Minimal Node.js + Express + TypeScript Feature starter using MYSQL, Drizzle ORM,
 
 - Express + TypeScript Feature structure
 - MYSQL + Drizzle integration
-- Hybrid auth: local credentials and OAuth providers (e.g., Google, GitHub, Facebook)
+- Hybrid auth: local credentials and OAuth providers (e.g., Google, GitHub)
 - Session-based authentication compatible with production
 - Environment-driven configuration with `.env`
 - Dev and production scripts
